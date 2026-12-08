@@ -1,0 +1,6 @@
+{
+  "name": "SHAN K DRAMA",
+  "description": "Premium Sinhala Localized Korean Drama Streaming Platform with offline downloads, WhatsApp sharing, active trailers, and profile customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
